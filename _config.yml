@@ -13,7 +13,7 @@ title                    : "Nikhil Rout"
 title_separator          : "-"
 name                     : &name "Nikhil Rout"
 description              : &description "Visiting RA, UCLA"
-url                      : https://NikhilRout.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io" or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
+url                      : https://nikhilrout.github.io
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "NikhilRout/NikhilRout.github.io"
 
@@ -143,9 +143,18 @@ og_description           :  # Social media default site image description
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
-  type                   : # Person or Organization (defaults to Person)
-  name                   : # If the user or organization name differs from the site's name
-  links: # An array of links to social media profiles
+  type                   : Person
+  name                   : Nikhil Rout
+  links:
+    - https://github.com/NikhilRout
+    - https://www.linkedin.com/in/nikhil-rout/
+    - https://scholar.google.com/citations?user=srBwyToAAAAJ
+  affiliation:
+    "@type": CollegeOrUniversity
+    name: University of California, Los Angeles
+    department:
+      "@type": Organization
+      name: ORCAS Lab
 
 
 # Analytics
@@ -161,6 +170,21 @@ include:
   - _pages
   - files
 exclude:
+  # Unused AcademicPages demos: keep their source out of the published site.
+  - _pages/cv-json.md
+  - _pages/markdown.md
+  - _pages/archive-layout-with-content.md
+  - _pages/non-menu-page.md
+  - _pages/page-archive.html
+  - _pages/collection-archive.html
+  - _pages/portfolio.html
+  - _pages/teaching.html
+  - _pages/talkmap.html
+  - _pages/terms.md
+  - _portfolio
+  - _teaching
+  - _talks
+  - talkmap
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache

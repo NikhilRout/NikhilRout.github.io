@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2026-foldsim/
 excerpt: #''
 date: 2026-11-19
-venue: 'Preprint, Under review.'
+venue: 'arXiv Preprint (Under Review)'
 paperurl: 'https://arxiv.org/abs/2611.26472'
 ---
 

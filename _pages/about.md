@@ -1,13 +1,15 @@
 ---
 permalink: /
-title: "About me"
+title: "Nikhil Rout"
+seo_title: "Nikhil Rout | UCLA"
+description: "Nikhil Rout is a Visiting Research Assistant at UCLA's ORCAS Lab, researching GPU architecture, Tensor Cores, and FPGA-accelerated RTL simulation."
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-I'm currently a Visiting RA at UCLA working on a Tensor Core Unit extension to the open-source RISC-V based [Vortex GPGPU](https://vortexgpgpu.github.io/), advised by [Prof. Blaise Tine](https://blaisetine.github.io/)
+I'm currently a Visiting RA in the Computer Science Department at UCLA working on the open-source RISC-V [Vortex GPGPU's](https://vortexgpgpu.github.io/) Tensor Core Unit extension and the [FoldSim](https://github.com/orcaslab/foldsim) FPGA-accelerated RTL simulator, advised by [Prof. Blaise Tine](https://blaisetine.github.io/)
 
 My research interests lie in making GPUs go Brrrr (efficiently!)
 

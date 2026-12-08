@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2026-simturn/
 excerpt: #''
 date: 2026-11-13
-venue: 'Preprint, Under review.'
+venue: 'arXiv Preprint (Under Review)'
 paperurl: 'https://arxiv.org/abs/2611.17827'
 ---
 

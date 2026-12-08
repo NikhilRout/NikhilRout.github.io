@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2026-roadblock/
 excerpt: #
 date: 2026-09-17
-venue: "ACM Parallel Architectures and Compilation Techniques (PACT), 2026"
+venue: "ACM International Conference on Parallel Architectures and Compilation Techniques (PACT), 2026"
 paperurl: 'https://arxiv.org/abs/2611.08526'
 slidesurl: 'https://docs.google.com/presentation/d/1Q7qDwjPgIiw7_PF_cF7wBfj7qf_e6PMhYQY8jJwbtI8/edit?usp=sharing'
 ---
